@@ -503,6 +503,25 @@ html.lbopen{overflow:hidden}
 @keyframes whyz{from{transform:scale(1)}to{transform:scale(1.04)}}
 @media (prefers-reduced-motion:reduce){.whyimg,.whyin,.whyin .wf{animation:none}}
 @media(min-width:561px){.why .whyimg{margin-top:56px}}
+button.ib{cursor:pointer;color:inherit;padding:0;font:inherit;position:relative}
+.snd .x{display:none}.snd:not(.on) .w1,.snd:not(.on) .w2{display:none}.snd:not(.on) .x{display:inline}
+.snd .eq{position:absolute;right:-3px;bottom:-3px;display:none;gap:1.5px;align-items:flex-end;height:9px;padding:1px 2px;border-radius:4px;background:#1f63ff}
+.snd.on.playing .eq{display:flex}.snd .eq b{width:2px;background:#eef3ff;border-radius:1px;animation:eqb .9s ease-in-out infinite}.snd .eq b:nth-child(2){animation-delay:-.3s}.snd .eq b:nth-child(3){animation-delay:-.6s}
+@keyframes eqb{0%,100%{height:2px}50%{height:7px}}
+.snd.on{border-color:#5b8cff;box-shadow:0 0 12px rgba(31,99,255,.5)}
+html.cur,html.cur *{cursor:none!important}
+.cdot,.cring{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;border-radius:50%;opacity:0;transition:opacity .25s}
+html.cur .cdot,html.cur .cring{opacity:1}
+.cdot{width:8px;height:8px;margin:-4px 0 0 -4px;background:#eef3ff;box-shadow:0 0 6px #a9c4ff,0 0 14px #5b8cff,0 0 28px #1f63ff}
+.cring{width:34px;height:34px;margin:-17px 0 0 -17px;border:1.5px solid rgba(91,140,255,.75);box-shadow:0 0 14px rgba(31,99,255,.45),inset 0 0 10px rgba(31,99,255,.25);display:grid;place-items:center;transition:width .25s,height .25s,margin .25s,background .25s,border-color .25s,opacity .25s}
+.cring span{font:600 11px Inter,sans-serif;letter-spacing:.06em;color:#eef3ff;opacity:0;transition:opacity .2s}
+.cring.hov{width:54px;height:54px;margin:-27px 0 0 -27px;background:rgba(31,99,255,.12);border-color:#a9c4ff}
+.cring.play{width:74px;height:74px;margin:-37px 0 0 -37px;background:rgba(31,99,255,.35);border-color:#a9c4ff;backdrop-filter:blur(2px)}.cring.play span{opacity:1}
+.cring.down{transform:scale(.85)}
+html.cur.cout .cdot,html.cur.cout .cring{opacity:0}
+.emblem .spk{transform-origin:60px 57.3px;animation:spk 3.2s ease-in-out infinite;filter:drop-shadow(0 0 4px #a9c4ff) drop-shadow(0 0 10px #5b8cff)}
+.emblem .spk2{transform-origin:73.5px 48.3px;animation:spk 3.2s ease-in-out infinite;animation-delay:-1.6s}
+@keyframes spk{0%,100%{transform:scale(.88) rotate(0);opacity:.85}50%{transform:scale(1.08) rotate(45deg);opacity:1}}
 @media(max-width:860px){.tkgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.why,.ablock.hero2,.ablock.small{grid-template-columns:minmax(0,1fr)}.diff{grid-template-columns:minmax(0,1fr)}.tkgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.mrow{grid-template-columns:36px minmax(0,1fr)}.mrow .cat{grid-column:2}}
 
@@ -534,7 +553,7 @@ main{padding-top:96px}
 </head>
 <body>
 <div class="space"><video autoplay muted loop playsinline poster="img/space.jpg"><source src="img/space.mp4" type="video/mp4"></video></div>
-<div class="gnav fixed"><span class="logo">SM <i>ZUBAYER</i></span><span class="links"><a href="#work">Work</a><a href="#awards">Awards</a><a href="#services">Services</a><a href="#experience">About</a></span><span class="gr"><a class="btn w" href="#contact">Start a project</a><a class="ib" title="WhatsApp" href="https://wa.me/8801721084848" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1a5 5 0 0 1-2.4-2.4l1-1-1-2z"/></svg></a><a class="ib" title="Email" href="mailto:zubayerveo3@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></span></div>
+<div class="gnav fixed"><span class="logo">SM <i>ZUBAYER</i></span><span class="links"><a href="#work">Work</a><a href="#awards">Awards</a><a href="#services">Services</a><a href="#experience">About</a></span><span class="gr"><button class="ib snd" id="sndbtn" type="button" title="Music &amp; sound on/off" aria-label="Music and sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w1" d="M15.5 9a4 4 0 0 1 0 6"/><path class="w2" d="M18 6.5a7.5 7.5 0 0 1 0 11"/><path class="x" d="M16 9.5l5 5M21 9.5l-5 5"/></svg><i class="eq"><b></b><b></b><b></b></i></button><a class="btn w" href="#contact">Start a project</a><a class="ib" title="WhatsApp" href="https://wa.me/8801721084848" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1a5 5 0 0 1-2.4-2.4l1-1-1-2z"/></svg></a><a class="ib" title="Email" href="mailto:zubayerveo3@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></span></div>
 <main>
 <section class="sec" id="home"><div class="wrap"><div class="site">
       
@@ -546,7 +565,7 @@ main{padding-top:96px}
           <div class="role">Mohammad Zubayer · AI Visualizer &amp; Video Editor</div>
           <p class="heroabout">I'm an AI visual storyteller who turns ideas into finished films. From concept and script to AI-generated scenes, motion graphics and the final edit, I build AI commercials, music videos and short films that look cinematic and say something. I use AI as a production tool; the story, direction and craft are mine.</p>
         </div>
-        <div class="emblem" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><radialGradient id="eg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5b8cff" stop-opacity=".55"/><stop offset="1" stop-color="#1f63ff" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="58" fill="url(#eg)"/><g class="ring" fill="none" stroke="#a9c4ff" stroke-width="1.5"><circle cx="60" cy="60" r="44" stroke-dasharray="4 7" opacity=".6"/><path d="M60 22l14 24M98 60l-24 14M60 98L46 74M22 60l24-14M87 33l-13 13M87 87L74 74M33 87l13-13M33 33l13 13" stroke="#5b8cff" stroke-width="2"/></g><circle cx="60" cy="60" r="30" fill="#0a1638" stroke="#5b8cff" stroke-width="2"/><path d="M53 47l20 13-20 13z" fill="#eef3ff"/></svg></div>
+        <div class="emblem" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><radialGradient id="eg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5b8cff" stop-opacity=".55"/><stop offset="1" stop-color="#1f63ff" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="58" fill="url(#eg)"/><g class="ring" fill="none" stroke="#a9c4ff" stroke-width="1.5"><circle cx="60" cy="60" r="44" stroke-dasharray="4 7" opacity=".6"/><path d="M60 22l14 24M98 60l-24 14M60 98L46 74M22 60l24-14M87 33l-13 13M87 87L74 74M33 87l13-13M33 33l13 13" stroke="#5b8cff" stroke-width="2"/></g><circle cx="60" cy="60" r="30" fill="#0a1638" stroke="#5b8cff" stroke-width="2"/><g class="spk"><path d="M60 41c1.6 9.4 6.9 14.7 16.3 16.3 0 0 0 0 0 0-9.4 1.6-14.7 6.9-16.3 16.3-1.6-9.4-6.9-14.7-16.3-16.3C53.1 55.7 58.4 50.4 60 41z" fill="#eef3ff"/></g><g class="spk2"><path d="M73.5 43.5c.5 2.8 2 4.3 4.8 4.8-2.8.5-4.3 2-4.8 4.8-.5-2.8-2-4.3-4.8-4.8 2.8-.5 4.3-2 4.8-4.8z" fill="#a9c4ff"/></g></svg></div>
       </div>
     </div></div></section>
 <section class="sec" id="awards"><div class="wrap"><div class="site"><div class="liveico" aria-hidden="true"><svg viewBox="0 0 64 64"><g fill="none" stroke="#a9c4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10h24v14a12 12 0 0 1-24 0z"/><path d="M20 14h-7a7 7 0 0 0 7 9M44 14h7a7 7 0 0 1-7 9M32 36v8M24 52h16M26 44h12v8H26z"/></g><g class="tw"><path d="M50 6l1.5 4 4 1.5-4 1.5L50 17l-1.5-4-4-1.5 4-1.5z" fill="#eef3ff"/></g><rect class="sweep" x="16" y="8" width="6" height="34" fill="#eef3ff" opacity=".35" transform="skewX(-20)"/></svg></div>
@@ -705,6 +724,40 @@ main{padding-top:96px}
 </main>
 <a class="wafab" href="https://wa.me/8801721084848" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1a5 5 0 0 1-2.4-2.4l1-1-1-2z"/></svg></a>
 <script>
+(()=>{const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const HOV='a,button,[role=button],.folder,.tabs span,.vid,.trb,input,textarea,label';
+let ctx=null;const S={on:false};try{S.on=localStorage.getItem('smz_snd')!=='0'}catch(e){S.on=true}
+const ac=()=>{if(!ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ctx=new C()}if(ctx.state==='suspended')ctx.resume();return ctx};
+const tone=(f1,f2,dur,vol,type)=>{if(!S.on)return;const c=ac();if(!c)return;const t=c.currentTime,o=c.createOscillator(),g=c.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f1,t);o.frequency.exponentialRampToValueAtTime(f2,t+dur);g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+0.008);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);o.connect(g).connect(c.destination);o.start(t);o.stop(t+dur+0.02)};
+const tick=()=>tone(2400,1800,0.045,0.025,'sine');
+const click=()=>{tone(520,880,0.09,0.07,'triangle');setTimeout(()=>tone(1100,1400,0.06,0.03,'sine'),40)};
+/* music */
+const bgm=new Audio('img/bgm.mp3');bgm.loop=true;bgm.preload='none';bgm.volume=0;let ok=true,fade;
+bgm.addEventListener('error',()=>{ok=false;btn&&btn.classList.remove('playing')});
+const fadeTo=(v,cb)=>{clearInterval(fade);fade=setInterval(()=>{const d=v-bgm.volume;if(Math.abs(d)<0.02){bgm.volume=v;clearInterval(fade);cb&&cb();return}bgm.volume=Math.max(0,Math.min(1,bgm.volume+Math.sign(d)*0.02))},60)};
+const btn=document.getElementById('sndbtn');
+const playM=()=>{if(!ok||!S.on)return;const p=bgm.play();if(p)p.then(()=>{btn&&btn.classList.add('playing');fadeTo(0.22)}).catch(()=>{})};
+const stopM=()=>{btn&&btn.classList.remove('playing');fadeTo(0,()=>bgm.pause())};
+const ui=()=>{if(!btn)return;btn.classList.toggle('on',S.on);btn.setAttribute('aria-pressed',S.on)};ui();
+if(btn)btn.addEventListener('click',e=>{e.stopPropagation();S.on=!S.on;try{localStorage.setItem('smz_snd',S.on?'1':'0')}catch(_){}ui();if(S.on){click();playM()}else stopM()});
+let started=false;const first=()=>{if(started)return;started=true;ac();playM()};
+['pointerdown','keydown'].forEach(ev=>addEventListener(ev,first,{once:false,passive:true}));
+/* pause music while a video plays in the lightbox */
+new MutationObserver(()=>{if(document.documentElement.classList.contains('lbopen')){if(!bgm.paused)fadeTo(0,()=>bgm.pause())}else if(started&&S.on&&bgm.paused)playM()}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
+/* sfx */
+let last=null;document.addEventListener('pointerover',e=>{const t=e.target.closest&&e.target.closest(HOV);if(t&&t!==last&&fine){tick()}last=t},{passive:true});
+document.addEventListener('pointerdown',e=>{if(e.target.closest&&e.target.closest(HOV)&&!e.target.closest('#sndbtn'))click()},{passive:true});
+/* cursor */
+if(!fine||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const d=document.createElement('div');d.className='cdot';const r=document.createElement('div');r.className='cring';r.innerHTML='<span>Play</span>';document.body.append(d,r);
+let mx=-100,my=-100,rx=-100,ry=-100,on=false;
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;if(!on){on=true;rx=mx;ry=my;document.documentElement.classList.add('cur')}d.style.transform=`translate(${mx}px,${my}px)`;
+const t=e.target.closest&&e.target;const v=t&&t.closest('.vid');r.classList.toggle('play',!!v);r.classList.toggle('hov',!v&&!!(t&&t.closest(HOV)))},{passive:true});
+document.addEventListener('mouseleave',()=>document.documentElement.classList.add('cout'));document.addEventListener('mouseenter',()=>document.documentElement.classList.remove('cout'));
+addEventListener('pointerdown',()=>r.classList.add('down'));addEventListener('pointerup',()=>r.classList.remove('down'));
+const loop=()=>{rx+=(mx-rx)*0.16;ry+=(my-ry)*0.16;r.style.transform=`translate(${rx}px,${ry}px)${r.classList.contains('down')?' scale(.85)':''}`;requestAnimationFrame(loop)};loop();
+})();
+
 (()=>{const g=document.querySelector('.genui');if(!g)return;const pc=g.querySelector('.gpct'),st=g.querySelector('.gstage'),T=7000,t0=performance.now();
 const L=[[0,'Writing prompt'],[.3,'Denoising frames'],[.6,'Rendering motion'],[.8,'Upscaling to 4K'],[.88,'Done ✓']];
 const an=g.querySelector('.gbar i');const tick=n=>{const A=an.getAnimations&&an.getAnimations()[0];const f=A&&A.currentTime!=null?(A.currentTime%T)/T:((n-t0)%T)/T;const p=f<.3?0:f>.8?100:Math.round((f-.3)/.5*100);pc.textContent=p+'%';let s='';L.forEach(([a,b])=>{if(f>=a)s=b});if(st.textContent!==s)st.textContent=s;requestAnimationFrame(tick)};requestAnimationFrame(tick)})();
